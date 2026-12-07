@@ -1,0 +1,40 @@
+html {
+	font-size: 18px;
+}
+
+.logo {
+	max-width: 50%;
+}
+
+.logo-small {
+	max-width: 3em;
+}
+
+.flag {
+	display: block;
+	width: 1.5em;
+	max-width: 1.5em;
+	box-shadow: 2px 2px black;
+	margin-right: 0.5em;
+}
+
+.grid-image {
+	max-width: 100%;
+	margin-bottom: 1em;
+}
+
+.schedule td {
+	min-width: 7em;
+}
+
+@media(min-width: 48em) {
+.content-size {
+	width: 75%;
+	margin: auto;
+}
+}
+
+.content-size {
+	margin-top: 2em;
+	margin-bottom: 6em;
+}
